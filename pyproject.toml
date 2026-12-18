@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fyp-drift"
+version = "0.1.0"
+description = "Feasibility pilot for detecting drift in biomedical knowledge graphs"
+requires-python = ">=3.14,<3.15"
+dependencies = ["pyarrow==26.0.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
