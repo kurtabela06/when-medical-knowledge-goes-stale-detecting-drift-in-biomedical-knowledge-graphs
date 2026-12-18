@@ -137,6 +137,9 @@ Mapping checks the manifest, pinned graph, prior comparison and pair file digest
 It requires a single assertion in `properties.relation_assertions` carrying both
 DrugCentral as source and indication as relation. A representative edge label or
 name match is insufficient. Exactly one endpoint must identify a disease.
+A DrugCentral assertion can use the source token `DRUG_CENTRAL`. Graph SNOMED
+strings exported with a terminal `.0` are compared as digit strings when the
+integer is below the exact-integer limit for binary64. The raw Parquet is preserved.
 A multicode node contributes each comparable ID. Count distinct ordered endpoint
 pairs per key, keeping zero, one and multiple matches separate within each source
 group. Their denominator is the group's unique key count. Check missing assertion

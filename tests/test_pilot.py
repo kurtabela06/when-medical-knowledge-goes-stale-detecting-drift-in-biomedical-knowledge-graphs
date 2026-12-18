@@ -143,3 +143,13 @@ def test_wrong_nested_type(inputs):
 def test_no_comparable_keys():
     with pytest.raises(ValueError, match="Mapping pending"):
         graph_index([edge("1", "a")], [{"id": "a", "properties": {"snomed_concept_ids": ["X:100"]}}])
+
+
+def test_dataverse_source_and_decimal_snomed_export():
+    edges = [edge("1", "a", source="DRUG_CENTRAL")]
+    diseases = [{"id": "a", "properties": {"snomed_concept_ids": [
+        "100.0", "0101", "100.5", "9007199254740992.0",
+    ]}}]
+    matches, counts = graph_index(edges, diseases)
+    assert set(matches) == {("1", "100"), ("1", "0101")}
+    assert counts["partial_disease_ids"] == 1

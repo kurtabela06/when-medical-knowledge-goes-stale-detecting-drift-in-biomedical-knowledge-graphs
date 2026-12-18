@@ -11,6 +11,16 @@ from .inputs import DISEASES, DRUGS, EDGES
 from .source import IDS, valid_id
 
 
+def graph_snomed_id(code):
+    """Recover a graph export's integral decimal ID when it can be represented exactly."""
+    if valid_id(code):
+        return code
+    digits = code.removesuffix(".0")
+    if digits != code and valid_id(digits) and int(digits) < 2**53:
+        return digits
+    return None
+
+
 def check_schema(raw):
     """Check nested Arrow types in footers before loading any rows."""
     checks = {
@@ -54,7 +64,7 @@ def graph_index(edges, diseases):
         assertions = props.get("relation_assertions") or []
         if not assertions:
             counts["missing_assertions"] += 1
-        if not any(a and (a.get("source") or "").casefold() == "drugcentral"
+        if not any(a and (a.get("source") or "").casefold() in {"drugcentral", "drug_central"}
                    and (a.get("relation") or "").casefold() == "indication"
                    for a in assertions):
             continue
@@ -66,7 +76,7 @@ def graph_index(edges, diseases):
             counts["missing_comparable_ids"] += 1
             continue
         codes = nodes[disease[0]]
-        usable = [code for code in codes if valid_id(code)]
+        usable = [key for code in codes if code is not None and (key := graph_snomed_id(code))]
         if not usable:
             counts["missing_comparable_ids"] += 1
             continue
