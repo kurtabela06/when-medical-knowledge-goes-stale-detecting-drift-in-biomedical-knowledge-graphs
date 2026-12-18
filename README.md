@@ -5,10 +5,11 @@ drug–disease assertions worth reviewing in OptimusKG. Exact keys measure recor
 overlap. Dated evidence and clinical scope determine whether a candidate represents
 drift and whether an earlier graph assertion has gone stale.
 
-The workspace provides input validation, source comparison, conditional graph
-mapping and synthetic tests. Real-data comparison, mapping and adjudication are
-pending. Evidence jurisdiction, verified change count, final reference-set size and
-model choice remain open.
+[Read the pilot findings](pilot/FINDINGS.md) · [Reproduce pilots 01–13](pilot/EXTENDED.md) · [Aggregate metrics](pilot/metrics.json)
+
+The December 2026 feasibility screen generated 260 distinct review candidates.
+Of these, 186 were flagged only by changes to ontology cross-references.
+Independent review is pending. No clinical accuracy estimates are available.
 
 ## Set up
 

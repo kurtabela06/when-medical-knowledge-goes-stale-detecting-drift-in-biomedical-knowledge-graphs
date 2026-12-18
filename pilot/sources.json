@@ -1,0 +1,142 @@
+{
+  "DailyMed/dm_spl_release_human_rx_part1.zip": {
+    "url": "https://dailymed-data.nlm.nih.gov/public-release-files/dm_spl_release_human_rx_part1.zip",
+    "sha256": "033301c7d783121f04ae8f2bc04ea59e6d20ad5d2f65ab03d3d7d7967c15bf22"
+  },
+  "DailyMed/dm_spl_release_human_rx_part2.zip": {
+    "url": "https://dailymed-data.nlm.nih.gov/public-release-files/dm_spl_release_human_rx_part2.zip",
+    "sha256": "675fdcfee82a1c78426a8cf2ffcb2b7125c625fdadf84948b4357b98aa044844"
+  },
+  "DailyMed/dm_spl_release_human_rx_part3.zip": {
+    "url": "https://dailymed-data.nlm.nih.gov/public-release-files/dm_spl_release_human_rx_part3.zip",
+    "sha256": "ff98705addb1b923b6137ef4d2eac05a40e6f152535f2a4d927cca22bc0950d5"
+  },
+  "DailyMed/dm_spl_release_human_rx_part4.zip": {
+    "url": "https://dailymed-data.nlm.nih.gov/public-release-files/dm_spl_release_human_rx_part4.zip",
+    "sha256": "4d84a904b3bf9e734456a104c9db5119ed851ee4b3fa8060e49d1232f151e4ed"
+  },
+  "DailyMed/dm_spl_release_human_rx_part5.zip": {
+    "url": "https://dailymed-data.nlm.nih.gov/public-release-files/dm_spl_release_human_rx_part5.zip",
+    "sha256": "814fb38050c51766664c5dbe86f62d8a52ec999c404f472d5f4a8092796484fb"
+  },
+  "DailyMed/dm_spl_release_human_rx_part6.zip": {
+    "url": "https://dailymed-data.nlm.nih.gov/public-release-files/dm_spl_release_human_rx_part6.zip",
+    "sha256": "d48528bdea9f83b0654a28e82f3c19e4cd4aa2d68b18e32394afc900de4978a1"
+  },
+  "DailyMed/dm_spl_zip_files_meta_data.zip": {
+    "url": "https://dailymed-data.nlm.nih.gov/public-release-files/dm_spl_zip_files_meta_data.zip",
+    "sha256": "39a10c8b05fa39ce968bc94f466403725ebb946096733d5aa631a3c2ba554a03"
+  },
+  "DailyMed/rxnorm_mappings.zip": {
+    "url": "https://dailymed-data.nlm.nih.gov/public-release-files/rxnorm_mappings.zip",
+    "sha256": "f8a638e37cccdc682f95847adcb1480e05b4091f7cf76b8c6ded7f1e0e2df654"
+  },
+  "DrugCentral/drugcentral-pgdump_20200918.sql.gz": {
+    "url": "https://unmtid-dbs.net/download/DrugCentral/20200918/drugcentral-pgdump_20200918.sql.gz",
+    "sha256": "a4110965f1c8902ce12d5d9424e4db73592d13b24cf819df766fba013576b3e9"
+  },
+  "DrugCentral/drugcentral.dump.010_05_2021.sql.gz": {
+    "url": "https://unmtid-dbs.net/download/DrugCentral/2021-10-05/drugcentral.dump.010_05_2021.sql.gz",
+    "sha256": "49fbcbf6f0c7fe4e00c7920c5ea8b2f020b60d983ae354cee1d53f89eaeeb4c8"
+  },
+  "DrugCentral/drugcentral.dump.05102023.sql.gz": {
+    "url": "https://unmtid-dbs.net/download/DrugCentral/2023-05-10/drugcentral.dump.05102023.sql.gz",
+    "sha256": "581cb73761180ac7bb15ab925031b00b44389e3dc0616861c74b78c96beaeee0"
+  },
+  "DrugCentral/drugcentral.dump.05162020.sql.gz": {
+    "url": "https://unmtid-dbs.net/download/DrugCentral/20200516/drugcentral.dump.05162020.sql.gz",
+    "sha256": "cd997672351b0c4296c8024d936a22bac648c0760dc17448274bca6cb854848e"
+  },
+  "DrugCentral/drugcentral.dump.07_22_2022.sql.gz": {
+    "url": "https://unmtid-dbs.net/download/DrugCentral/2022-07-22/drugcentral.dump.07_22_2022.sql.gz",
+    "sha256": "363ab212b6515e857c72c5b18e496c21c2686e1ca0607d10e977ae6dcb863275"
+  },
+  "DrugCentral/drugcentral.dump.08222022.sql.gz": {
+    "url": "https://unmtid-dbs.net/download/DrugCentral/2022-08-22/drugcentral.dump.08222022.sql.gz",
+    "sha256": "c2a1c958d521706ccb7256b03f3546c0b0680a653e276bc9dbcb95cc79f3f4c2"
+  },
+  "DrugCentral/drugcentral.dump.08262018.sql.gz": {
+    "url": "https://unmtid-dbs.net/download/DrugCentral/20180826/drugcentral.dump.08262018.sql.gz",
+    "sha256": "73670de7bbe32afedb0a78d70d93f9c6c54f51f21c94b6a9bd9d6338c580e11a"
+  },
+  "DrugCentral/drugcentral.dump.09022026.sql.gz": {
+    "url": "https://unmtid-dbs.net/download/DrugCentral/2027/db_dump/drugcentral.dump.09022026.sql.gz",
+    "sha256": "7c2b448862ad065db6aeb19b08658a33474e54f68084be54c0192a23707da929"
+  },
+  "FDA/OrangeBook/EOBZIP_2026_11.zip": {
+    "url": "https://www.fda.gov/media/76860/download?attachment",
+    "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da"
+  },
+  "FDA/PurpleBook/purplebook-search-August-data-download.csv": {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-August-data-download.csv",
+    "sha256": "53b21871b4cd439abd6bb2fafa4447df0dd44e2da3cfcf51550298aef9afe2b5"
+  },
+  "FDA/PurpleBook/purplebook-search-october-data-download.csv": {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2023/purplebook-search-october-data-download.csv",
+    "sha256": "a70aea4a7a1cfea36b87cf14e28cee5c93dbbd99a73e516a93c48c000cec747d"
+  },
+  "MONDO/mondo-2023-09-12.obo": {
+    "url": "https://github.com/monarch-initiative/mondo/releases/download/v2023-09-12/mondo.obo",
+    "sha256": "227056b3223f7e2a3ad4f07be6fed8bade71b7645b876f623064407693ed89f1"
+  },
+  "MONDO/mondo-2026-09-01.obo": {
+    "url": "https://github.com/monarch-initiative/mondo/releases/download/v2026-09-01/mondo.obo",
+    "sha256": "50c8367f9bd9978321eedf84d4e2e79cb757efbed514c81effb00b9ad2e49994"
+  },
+  "raw/Drugcentral_2026-09-25.pgdump": {
+    "url": "https://unmtid-dbs.net/download/DrugCentral/2027/db_dump/Drugcentral_2026-09-25.pgdump",
+    "sha256": "5afea88f6a1916f250c28c10ab988e7464ca6fd5ccf2c42f080600473de732dc"
+  },
+  "raw/disease.parquet": {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/14220892",
+    "sha256": "5a8a8bd2d307b829514487f43e9efc622294445ca69a3d112a8e08a91d3397a2"
+  },
+  "raw/drug.parquet": {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/14220910",
+    "sha256": "2b0d221757f1de436dc74b21beb452082e43f3c7ec7e6630d2b0d20a25769c2b"
+  },
+  "raw/drug_disease.parquet": {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/14220904",
+    "sha256": "2623f166413ee7e46e9d45a71a55d7adc76d7299531b335d5b014b97eeb8b575"
+  },
+  "raw/drugcentral.dump.11012023.sql": {
+    "url": "https://unmtid-dbs.net/download/DrugCentral/2023-11-01/drugcentral.dump.11012023.sql.gz",
+    "sha256": "d774a552f04bd352e06a7d19c2d95921c5c8c2bf47b3de9d372380f5ce35a277"
+  },
+  "regulatory/ca": {
+    "url": "https://health-products.canada.ca/api/drug/drugproduct/?lang=en&type=json",
+    "sha256": "45540187a8868ee1e7396d210700d189df0ed108fad3f856ace3a02945b205dd"
+  },
+  "regulatory/drugs": {
+    "url": "https://www.fda.gov/media/89850/download",
+    "sha256": "1efb16cc214d5b0093f2e2ce1d55094523cb78fcd64e270d637489aed87a5db7"
+  },
+  "regulatory/ingredients": {
+    "url": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json",
+    "sha256": "3935bcb97db8029481346e479fa7339ee116b854d639a300621eb8cf10b83ff7"
+  },
+  "regulatory/medicines.xlsx": {
+    "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+    "sha256": "0232f8169f0600ccab390e62780d4e7f9995aaf58a38ef985cc755c1712217c8"
+  },
+  "regulatory/mhra": {
+    "url": "https://www.gov.uk/api/search.json?filter_content_store_document_type=medical_safety_alert&count=1500",
+    "sha256": "0472b10b0ec3254ae8b9a8bddf819c95e0ef7c7b8d0273b855da36e5cdc68132"
+  },
+  "regulatory/status": {
+    "url": "https://health-products.canada.ca/api/drug/status/?lang=en&type=json",
+    "sha256": "face20f5a6ff973deb1d7a0cb6a4927bbd5b13d0cabc8cce984b98d2a049966b"
+  },
+  "regulatory/withdrawn-cancer-accelerated-approvals": {
+    "url": "https://www.fda.gov/drugs/cancer-approvals/withdrawn-cancer-accelerated-approvals",
+    "sha256": "d7e7fd9578f1076bb0c129be7e1e96711108aa6c7172b31368fcf093f0950660"
+  },
+  "regulatory/withdrawn-infectious-disease-accelerated-approvals": {
+    "url": "https://www.fda.gov/drugs/accelerated-approval-program/withdrawn-infectious-disease-accelerated-approvals",
+    "sha256": "9ce43699ef77bbaa70a6aa8898c611b15cd406c758972b072d29797d033b1c0e"
+  },
+  "regulatory/withdrawn-non-malignant-hematological-neurological-and-other-disorder-indications-accelerated": {
+    "url": "https://www.fda.gov/drugs/accelerated-approval-program/withdrawn-non-malignant-hematological-neurological-and-other-disorder-indications-accelerated",
+    "sha256": "26f9a47514ee9e9bb0d07e3f647847466eebae66235663eada6ec5df0a2f5a18"
+  }
+}

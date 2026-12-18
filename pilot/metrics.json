@@ -1,0 +1,273 @@
+{
+  "01": {
+    "dc_edges": 4420,
+    "in_both_multiple_matches": 42,
+    "in_both_no_exact_match": 5117,
+    "in_both_one_exact_match": 4346,
+    "new_only_no_exact_match": 173
+  },
+  "02": {
+    "oncology later": {
+      "events": 1,
+      "ingredient_hits": 1
+    },
+    "oncology prior": {
+      "events": 26,
+      "ingredient_hits": 23
+    },
+    "oncology window": {
+      "events": 9,
+      "ingredient_hits": 7
+    }
+  },
+  "03": {
+    "canada_names": 209,
+    "canada_product_hits": 696,
+    "manual_drugs": 13,
+    "manual_recovered": 17,
+    "screen": {
+      "EMA later": {
+        "events": 7,
+        "ingredient_hits": 4
+      },
+      "EMA prior": {
+        "events": 224,
+        "ingredient_hits": 109
+      },
+      "EMA unknown": {
+        "events": 86,
+        "ingredient_hits": 45
+      },
+      "EMA window": {
+        "events": 73,
+        "ingredient_hits": 38
+      },
+      "other FDA prior": {
+        "events": 13,
+        "ingredient_hits": 1
+      },
+      "other FDA window": {
+        "events": 8,
+        "ingredient_hits": 1
+      }
+    },
+    "uk_alerts": 1486,
+    "uk_title_flags": 0
+  },
+  "04": {
+    "bulk_sets": 53013,
+    "matched_names": 785,
+    "matched_sets": 3300,
+    "sample": 40,
+    "status": {
+      "missing endpoint": 2,
+      "same version": 3,
+      "text changed": 14,
+      "text identical": 21
+    },
+    "with_rxnorm": 50436,
+    "word_sequence_changes": 10
+  },
+  "05": {
+    "distinct_structures": 143,
+    "first_product_approval_prior": 29,
+    "first_product_approval_unknown": 94,
+    "first_product_approval_window": 50,
+    "previous_drug_False_previous_condition_False": 21,
+    "previous_drug_False_previous_condition_True": 117,
+    "previous_drug_True_previous_condition_False": 11,
+    "previous_drug_True_previous_condition_True": 24
+  },
+  "06": {
+    "ingredient_linked_edges": 222,
+    "literal_condition_edges": 45
+  },
+  "07": {
+    "changed": 20,
+    "distinct_codes": 758,
+    "gained": 2,
+    "lost": 1,
+    "newly_obsolete": 2,
+    "pairs_with_xref_difference": 185,
+    "unchanged": 601,
+    "unmapped": 134
+  },
+  "08": [
+    {
+      "file": "drugcentral.dump.08262018.sql.gz",
+      "identical_table_to": null,
+      "pairs": 8455
+    },
+    {
+      "file": "drugcentral.dump.05162020.sql.gz",
+      "gained": 187,
+      "identical_table_to": null,
+      "lost": 0,
+      "lost_in_graph": 0,
+      "new_contra_on_retained": 0,
+      "pairs": 8642,
+      "returned": 0,
+      "switched_to_contra": 0
+    },
+    {
+      "file": "drugcentral-pgdump_20200918.sql.gz",
+      "gained": 0,
+      "identical_table_to": "drugcentral.dump.05162020.sql.gz",
+      "lost": 0,
+      "lost_in_graph": 0,
+      "new_contra_on_retained": 0,
+      "pairs": 8642,
+      "returned": 0,
+      "switched_to_contra": 0
+    },
+    {
+      "file": "drugcentral.dump.010_05_2021.sql.gz",
+      "gained": 149,
+      "identical_table_to": null,
+      "lost": 0,
+      "lost_in_graph": 0,
+      "new_contra_on_retained": 0,
+      "pairs": 8791,
+      "returned": 0,
+      "switched_to_contra": 0
+    },
+    {
+      "file": "drugcentral.dump.07_22_2022.sql.gz",
+      "gained": 323,
+      "identical_table_to": null,
+      "lost": 1,
+      "lost_in_graph": 0,
+      "new_contra_on_retained": 0,
+      "pairs": 9113,
+      "returned": 0,
+      "switched_to_contra": 0
+    },
+    {
+      "file": "drugcentral.dump.08222022.sql.gz",
+      "gained": 36,
+      "identical_table_to": null,
+      "lost": 0,
+      "lost_in_graph": 0,
+      "new_contra_on_retained": 0,
+      "pairs": 9149,
+      "returned": 0,
+      "switched_to_contra": 0
+    },
+    {
+      "file": "drugcentral.dump.05102023.sql.gz",
+      "gained": 100,
+      "identical_table_to": null,
+      "lost": 2,
+      "lost_in_graph": 0,
+      "new_contra_on_retained": 0,
+      "pairs": 9247,
+      "returned": 0,
+      "switched_to_contra": 0
+    },
+    {
+      "file": "drugcentral.dump.11012023.sql",
+      "gained": 259,
+      "identical_table_to": null,
+      "lost": 1,
+      "lost_in_graph": 0,
+      "new_contra_on_retained": 0,
+      "pairs": 9505,
+      "returned": 0,
+      "switched_to_contra": 0
+    },
+    {
+      "file": "drugcentral.dump.09022026.sql.gz",
+      "gained": 173,
+      "identical_table_to": null,
+      "lost": 0,
+      "lost_in_graph": 0,
+      "new_contra_on_retained": 0,
+      "pairs": 9678,
+      "returned": 0,
+      "switched_to_contra": 0
+    },
+    {
+      "file": "Drugcentral_2026-09-25.pgdump",
+      "gained": 0,
+      "identical_table_to": "drugcentral.dump.09022026.sql.gz",
+      "lost": 0,
+      "lost_in_graph": 0,
+      "new_contra_on_retained": 0,
+      "pairs": 9678,
+      "returned": 0,
+      "switched_to_contra": 0
+    }
+  ],
+  "08_loss_review": {
+    "same_drug_additions": 4,
+    "same_row_id": 2
+  },
+  "09": {
+    "CONTRAINDICATION": 339,
+    "OFF_LABEL_USE": 234,
+    "concurrent_source_indication_contra": 0
+  },
+  "10": {
+    "normal": {
+      "guarded": {
+        "retain": 4346
+      },
+      "naive": {
+        "retain": 4346
+      }
+    },
+    "silent_omission": {
+      "guarded": {
+        "retire": 4346
+      },
+      "naive": {
+        "retire": 4346
+      }
+    },
+    "timeout": {
+      "guarded": {
+        "defer": 4346
+      },
+      "naive": {
+        "retire": 4346
+      }
+    },
+    "unresolved_id": {
+      "guarded": {
+        "defer": 4346
+      },
+      "naive": {
+        "retire": 4346
+      }
+    }
+  },
+  "11": {
+    "distinct_trials": 10,
+    "medline_hits": 15,
+    "queries": 17,
+    "trial_results_hits": 9,
+    "unique_sampled_pmids": 116
+  },
+  "12": {
+    "orange_discontinued_and_active": 369,
+    "orange_names": 616,
+    "purple_added": 0,
+    "purple_later": 106,
+    "purple_missing": 0,
+    "purple_prior": 106
+  },
+  "13": {
+    "adjudicated": 0,
+    "by_signal": {
+      "label_literal": 19,
+      "prior_literal": 45,
+      "shortlist": 17,
+      "xref": 188
+    },
+    "confirmed_stale": null,
+    "multi_signal": 9,
+    "non_ontology_screen": 74,
+    "ontology_only": 186,
+    "unique_review_edges": 260
+  }
+}

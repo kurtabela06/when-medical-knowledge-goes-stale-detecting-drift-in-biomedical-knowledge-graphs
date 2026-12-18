@@ -1,8 +1,8 @@
 # Reproduce the feasibility pilot
 
-Setup covers metadata checks and offline synthetic tests. The commands for real
-comparison, mapping and review below are for a later research session. No pilot
-outcomes are reported here.
+This page describes the original comparison and graph mapping. See the
+[extended guide](EXTENDED.md) for all 13 pilots and [findings](FINDINGS.md)
+for interpretation. The extended runner can also build the original comparison.
 
 ## Environment
 
